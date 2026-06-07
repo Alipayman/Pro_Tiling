@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Pro Tiling & Waterproofing Melbourne for bathroom tiling, kitchen tiling, waterproofing, caulking and commercial tiling quotes." />
+  <title>Contact Pro Tiling & Waterproofing Melbourne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Pro Tiling home">
+        <img class="brand-logo" src="assets/pro-tiling-logo.png" alt="Pro Tiling Tiling & Waterproofing logo" />
+      </a>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu">
+        <div class="nav-dropdown">
+          <button class="dropdown-toggle" type="button" aria-expanded="false" aria-label="Open services menu">
+            Services <span aria-hidden="true">⌄</span>
+          </button>
+          <div class="dropdown-panel">
+            <a href="index.html#services">All services</a>
+            <a href="index.html#services">Bathroom tiling</a>
+            <a href="index.html#services">Kitchen tiling</a>
+            <a href="index.html#services">Wall & floor tiling</a>
+            <a href="index.html#services">Outdoor tiling</a>
+            <a href="index.html#services">Waterproofing</a>
+            <a href="index.html#services">Caulking</a>
+            <a href="index.html#services">Commercial tiling</a>
+          </div>
+        </div>
+        <a href="index.html#work">Gallery</a>
+        <a href="index.html#process">Process</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-call" href="tel:0424879070">Call 0424 879 070</a>
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+    <section class="page-hero section-pad">
+      <div class="container reveal">
+        <p class="eyebrow">Contact us</p>
+        <h1>Get a quote for your tiling or waterproofing project.</h1>
+        <p class="hero-text">Call Pro Tiling & Waterproofing or send an enquiry with your service type, suburb and project details.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="tel:0424879070">Call 0424 879 070</a>
+          <a class="btn ghost" href="mailto:info@pro-tiling.com.au">Email us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Contact us</p>
+          <h2>Ready to start your tiling project?</h2>
+          <p>Call now or send a message and we’ll help you organise a quote.</p>
+          <div class="contact-details">
+            <a href="tel:0424879070">0424 879 070</a>
+            <a href="mailto:info@pro-tiling.com.au">info@pro-tiling.com.au</a>
+            <span>125 Lonsdale St, Melbourne VIC 3000</span>
+          </div>
+          <iframe class="map" title="Pro Tiling Melbourne map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=125%20Lonsdale%20St%2C%20Melbourne%20VIC%203000&output=embed"></iframe>
+        </div>
+
+        <form class="contact-form reveal" id="quoteForm">
+          <label>Name<input type="text" name="name" required placeholder="Your name"></label>
+          <label>Email<input type="email" name="email" placeholder="you@email.com"></label>
+          <label>Phone<input type="tel" name="phone" required placeholder="Your phone number"></label>
+          <label>Service needed
+            <select name="service" required>
+              <option value="">Select a service</option>
+              <option>Bathroom tiling</option>
+              <option>Kitchen tiling</option>
+              <option>Wall & floor tiling</option>
+              <option>Outdoor tiling</option>
+              <option>Waterproofing</option>
+              <option>Caulking</option>
+              <option>Commercial tiling</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="5" placeholder="Tell us about the project, location and timing"></textarea></label>
+          <button class="btn primary full" type="submit">Send enquiry</button>
+          <p class="form-note">This opens your email app with the enquiry ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <a class="mobile-call" href="tel:0424879070">Call now</a>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> Pro Tiling & Waterproofing. All rights reserved.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
